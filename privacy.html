@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — FullPageSnap</title>
+<style>
+  :root {
+    --accent: #4DD0E1;
+    --dark: #1F2D3D;
+    --bg1: #141320; --bg2: #2a2939;
+    --panel: rgba(255,255,255,.04);
+    --border: #3a3947;
+    --muted: #b1b1bc;
+    --white: #fbfbfe;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body {
+    font-family: "Segoe UI", "Segoe UI Semibold", Arial, sans-serif;
+    color: var(--white);
+  }
+  body {
+    background: linear-gradient(135deg, var(--bg1), var(--bg2));
+    min-height: 100vh;
+    padding: 56px 24px 80px;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .badge {
+    display:flex; align-items:center; gap:14px; margin-bottom: 28px;
+  }
+  .badge img { width:40px; height:40px; display:block; }
+  .badge span { font-size:20px; font-weight:600; }
+  h1 { font-size: 32px; font-weight:700; margin-bottom: 8px; }
+  .updated { color: var(--muted); font-size: 14px; margin-bottom: 36px; }
+  h2 {
+    font-size: 20px; font-weight:600; color: var(--accent);
+    margin: 36px 0 12px;
+  }
+  p, li { font-size: 15px; line-height:1.7; color: var(--white); }
+  p { margin-bottom: 14px; }
+  ul { padding-left: 22px; margin-bottom: 14px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); }
+  table {
+    width:100%; border-collapse: collapse; margin: 8px 0 18px;
+    background: var(--panel); border:1px solid var(--border); border-radius:10px;
+    overflow:hidden;
+  }
+  th, td {
+    text-align:left; padding: 12px 16px; font-size:14px; line-height:1.6;
+    border-bottom: 1px solid var(--border); vertical-align: top;
+  }
+  th { color: var(--accent); font-weight:600; background: rgba(77,208,225,.08); }
+  tr:last-child td { border-bottom: none; }
+  td:first-child { white-space: nowrap; font-family: Consolas, "Courier New", monospace; color: var(--accent); }
+  .contact { margin-top: 40px; padding-top: 24px; border-top:1px solid var(--border); color: var(--muted); }
+  code { font-family: Consolas, "Courier New", monospace; background: rgba(255,255,255,.06); padding: 1px 6px; border-radius: 4px; }
+</style>
+</head>
+<body>
+  <main>
+    <div class="badge">
+      <img src="icons/icon128.png" alt="FullPageSnap">
+      <span>FullPageSnap</span>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 2026-06-07</p>
+
+    <p>
+      FullPageSnap is a Chrome extension for capturing, annotating, blurring,
+      and saving screenshots. This page explains what data the extension
+      touches and how.
+    </p>
+
+    <h2>Screenshots — 100% local</h2>
+    <p>
+      All capture, annotation, blurring, and export happens entirely inside
+      your browser. Captured images are never transmitted to us or to any
+      third-party server — nothing about the pages you capture (their content,
+      URLs, or images) ever leaves your device. This is also stated in the
+      extension's store listing.
+    </p>
+
+    <h2>Permissions we request, and why</h2>
+    <table>
+      <tr><th>Permission</th><th>What it's for</th></tr>
+      <tr>
+        <td>activeTab, scripting,<br>host permission &lt;all_urls&gt;</td>
+        <td>Inject the capture overlay and editor onto the page you're viewing,
+          on any site, only when you trigger a capture. We don't read or
+          collect page content beyond what's needed to render the screenshot
+          you explicitly request.</td>
+      </tr>
+      <tr>
+        <td>downloads</td>
+        <td>Save your exported screenshot (PNG/JPEG) to your Downloads folder
+          when you click <strong>Download</strong>.</td>
+      </tr>
+      <tr>
+        <td>storage</td>
+        <td>Remember your preferences (last-used tool, color, brush size, trial
+          status — see below) locally in your browser via <code>chrome.storage</code>.
+          This data stays on your device; we have no server to send it to.</td>
+      </tr>
+    </table>
+
+    <h2>Free trial &amp; license (Pro features)</h2>
+    <p>If/when paid Pro features are introduced with a free-trial period:</p>
+    <ul>
+      <li>The date your trial started is stored <strong>locally</strong> in
+        <code>chrome.storage.local</code> on your device. It is never
+        transmitted anywhere by us.</li>
+      <li>Purchases are handled by <a href="https://gumroad.com" target="_blank" rel="noopener">Gumroad</a>,
+        a third-party payment processor. When you buy a license, Gumroad
+        collects whatever it needs to process the purchase (e.g., email
+        address, payment details) — see
+        <a href="https://gumroad.com/privacy" target="_blank" rel="noopener">Gumroad's own privacy policy</a>
+        for how they handle that data. We do not receive or store your payment
+        information.</li>
+      <li>The license key you receive is verified by sending it directly from
+        your browser to Gumroad's license-verification API
+        (<code>api.gumroad.com</code>), then stored locally so you don't have
+        to re-enter it. We do not see, collect, or store your license key
+        ourselves.</li>
+    </ul>
+
+    <h2>What we don't do</h2>
+    <ul>
+      <li>We don't run servers that receive your screenshots, page content, or browsing data.</li>
+      <li>We don't use analytics, trackers, or advertising networks.</li>
+      <li>We don't sell or share your data with third parties, other than the
+        payment processor strictly needed to complete a purchase you initiate.</li>
+    </ul>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      If this policy changes, the updated version will be posted at this same
+      URL with a new "Last updated" date.
+    </p>
+
+    <p class="contact">
+      Questions about this policy? Contact:
+      <a href="mailto:agatisinvestama@gmail.com">agatisinvestama@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
